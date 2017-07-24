@@ -1,4 +1,4 @@
-#Columns
+# Columns
 
 _Columns_ are used throughout the framework to set things out. A 10 column wide row can be created which can house an arbitrary amount of columns inside, all the way up to 10 units.
 
